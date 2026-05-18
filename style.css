@@ -1,0 +1,136 @@
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url("https://imgs.search.brave.com/ekmef58b-5ArNmkKYRNfHDhl57aJOFdlvh-dXr-YFBQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTE0/MDQ2MjM0My9lcy9m/b3RvL2NvbG9yZnVs/LXNvY2Nlci1maWVs/ZC1kaXJlY3RseS1h/Ym92ZS5qcGc_cz02/MTJ4NjEyJnc9MCZr/PTIwJmM9cERiQlo1/ZjdNd2pyMWlVOTJl/WUFkcEdvb1dDVG5s/X29vMEdhTWdxZ2pY/ND0");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 700px;
+    width: 675px;
+    background-color: #333;
+    padding: 50px;
+    border-radius: 40px;
+    gap: 1.3rem;
+}
+.card .text-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0;
+}
+.card .text-heading h1 {
+    font-size: 40px;
+    color: #fff;
+    
+}
+
+.photo-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+#character-photo {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 4px solid #fff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    background-color: #1f1f1f;
+}
+
+#character-name {
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    min-height: 1.2rem;
+}
+
+.card .text-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0;
+
+}
+    .card .text-box p {
+        font-size: 1.8rem;
+        color: white;
+        text-align: center;
+        min-height: 110px;
+       
+    }
+
+    .card .btn-box{
+        display: flex;
+    flex: 0;
+
+    }
+    .card .btn-box button {
+        width: 300px;
+        height: 70px;
+        background-color: rgb(156, 143, 238);
+        border: none;
+        outline: none;
+        border-radius: 10px;
+        font-size: 2rem;
+        transition: all 0.3s;
+        box-shadow: 4px 4px 20px 0px rgba(0, 0, 0, 0.75);
+    }
+
+    .card .btn-box button:hover {
+        background-color: rgb(169, 158, 241);
+    }
+
+    .card .btn-box button:active {
+        background-color: rgb(91, 69, 236);
+        transform: translate(2px, 2px);
+        box-shadow: 0px 0px 0px 10 rgb(0, 0, 0);
+    }
+
+@media (max-width: 760px) {
+    .card {
+        width: 95%;
+        padding: 30px 18px;
+    }
+
+    .card .text-heading h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    #character-photo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .card .text-box p {
+        font-size: 1.35rem;
+    }
+
+    .card .btn-box button {
+        width: 240px;
+        height: 60px;
+        font-size: 1.6rem;
+    }
+}
+    
